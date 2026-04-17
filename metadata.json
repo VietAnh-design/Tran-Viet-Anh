@@ -1,0 +1,6 @@
+{
+  "name": "Architectural Kanban",
+  "description": "A sophisticated Kanban board for architectural projects, featuring real-time updates via Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
